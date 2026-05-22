@@ -1,0 +1,55 @@
+# List Network Requests
+
+| reqid | method | url | status |
+|---|---|---|---|
+| 7 | GET | http://localhost:5173/ | success - 200 |
+| 8 | GET | http://localhost:5173/@vite/client | failed - 304 |
+| 9 | GET | http://localhost:5173/src/main.jsx?t=1776247778343 | success - 200 |
+| 10 | GET | http://localhost:5173/@react-refresh | failed - 304 |
+| 11 | GET | http://localhost:5173/node_modules/.vite/deps/react.js?v=fbbf169c | success - 200 |
+| 12 | GET | http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=a0372cd7 | success - 200 |
+| 13 | GET | http://localhost:5173/src/index.css | failed - 304 |
+| 14 | GET | http://localhost:5173/src/App.jsx?t=1776247778343 | success - 200 |
+| 15 | GET | http://localhost:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=fbbf169c | success - 200 |
+| 16 | GET | http://localhost:5173/node_modules/vite/dist/client/env.mjs | failed - 304 |
+| 17 | GET | http://localhost:5173/node_modules/.vite/deps/chunk-BoAXSpZd.js?v=1be1e0ba | success - 200 |
+| 18 | GET | http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=5e49db04 | success - 200 |
+| 19 | GET | http://localhost:5173/node_modules/.vite/deps/lucide-react.js?v=07a27cd4 | success - 200 |
+| 20 | GET | http://localhost:5173/src/components/Dashboard.jsx?t=1776247774319 | failed - 304 |
+| 21 | GET | http://localhost:5173/src/components/EmployeeList.jsx?t=1776247776335 | failed - 304 |
+| 22 | GET | http://localhost:5173/src/components/EmployeeForm.jsx?t=1776247778343 | failed - 304 |
+| 23 | GET | http://localhost:5173/node_modules/.vite/deps/axios.js?v=70335855 | success - 200 |
+| 24 | GET | http://localhost:5173/node_modules/.vite/deps/react-dom.js?v=fbbf169c | success - 200 |
+| 25 | GET | https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap | success - 200 |
+| 26 | GET | https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2 | success - 200 |
+| 27 | GET | http://127.0.0.1:5000/api/employees | pending |
+| 28 | GET | http://127.0.0.1:5000/api/employees | pending |
+| 29 | GET | data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4= | success - 200 |
+| 31 | OPTIONS | http://127.0.0.1:5000/api/employees | pending |
+| 32 | POST | http://127.0.0.1:5000/api/employees | pending |
+| 33 | POST | http://127.0.0.1:5000/api/employees | pending |
+| 34 | OPTIONS | http://127.0.0.1:5000/api/employees | pending |
+| 35 | GET | http://localhost:5000/api/employees | failed - net::ERR_FAILED |
+| 36 | GET | http://localhost:5173/employees/new | success - 200 |
+| 37 | GET | http://localhost:5173/@vite/client | failed - 304 |
+| 38 | GET | http://localhost:5173/src/main.jsx?t=1776247778343 | failed - 304 |
+| 39 | GET | http://localhost:5173/@react-refresh | failed - 304 |
+| 40 | GET | http://localhost:5173/node_modules/.vite/deps/react.js?v=fbbf169c | success - 200 |
+| 41 | GET | http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=a0372cd7 | success - 200 |
+| 42 | GET | http://localhost:5173/src/index.css | failed - 304 |
+| 43 | GET | http://localhost:5173/src/App.jsx?t=1776247778343 | failed - 304 |
+| 44 | GET | http://localhost:5173/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=fbbf169c | success - 200 |
+| 45 | GET | http://localhost:5173/node_modules/vite/dist/client/env.mjs | failed - 304 |
+| 46 | GET | http://localhost:5173/node_modules/.vite/deps/chunk-BoAXSpZd.js?v=1be1e0ba | success - 200 |
+| 47 | GET | http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=5e49db04 | success - 200 |
+| 48 | GET | http://localhost:5173/node_modules/.vite/deps/lucide-react.js?v=07a27cd4 | success - 200 |
+| 49 | GET | http://localhost:5173/src/components/Dashboard.jsx?t=1776247774319 | failed - 304 |
+| 50 | GET | http://localhost:5173/src/components/EmployeeList.jsx?t=1776247776335 | failed - 304 |
+| 51 | GET | http://localhost:5173/src/components/EmployeeForm.jsx?t=1776247778343 | failed - 304 |
+| 52 | GET | http://localhost:5173/node_modules/.vite/deps/axios.js?v=70335855 | success - 200 |
+| 53 | GET | http://localhost:5173/node_modules/.vite/deps/react-dom.js?v=fbbf169c | success - 200 |
+| 54 | GET | https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap | success - 200 |
+| 55 | GET | https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2 | success - 200 |
+| 56 | GET | data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4= | success - 200 |
+| 58 | OPTIONS | http://127.0.0.1:5000/api/employees | pending |
+| 59 | POST | http://127.0.0.1:5000/api/employees | pending |
